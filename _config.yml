@@ -1,0 +1,4 @@
+# Keeps the instruction files off the public website (they still show in the GitHub repo).
+exclude:
+  - FOR-MADELEINE.md
+  - README.md

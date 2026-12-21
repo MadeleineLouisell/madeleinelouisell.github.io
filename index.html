@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!--
+  =====================================================================
+  HI MADELEINE!
+
+  This is your whole website in one file. Notes like this one (grey text
+  between <!- - and - ->) are invisible on the real site. They're just
+  here to guide you.
+
+  Anywhere you see "EDIT:" is a spot you can change.
+  Tip: press Ctrl+F (or Cmd+F on a Mac) and search for EDIT to jump
+  between them.
+
+  Golden rule: only change the WORDS between the > and < marks.
+  Leave the <tags> themselves alone.
+
+      <p>Change this sentence.</p>
+         ^^^^^^^^^^^^^^^^^^^^^  only this part
+
+  Anything in [square brackets] is a placeholder waiting for you.
+
+  Full step-by-step instructions: open FOR-MADELEINE.md in your repo.
+  =====================================================================
+-->
+
+<!-- EDIT: The name that shows on the browser tab. -->
+<title>Madeleine Louisell</title>
+
+<!-- EDIT: The one-line description Google shows under your site's link. -->
+<meta name="description" content="Madeleine Louisell is a reporter, photographer and filmmaker in Colorado Springs.">
+
+<!-- (Controls the preview card when someone texts or posts a link to your site. Fine to leave.) -->
+<meta property="og:title" content="Madeleine Louisell">
+<meta property="og:description" content="Reporter, photographer and filmmaker in Colorado Springs.">
+<meta property="og:image" content="https://madeleinelouisell.github.io/images/hero-soul-slinger.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="name-mark">Madeleine Louisell</a>
+    <nav>
+      <a href="#writing">Writing</a>
+      <a href="#photography">Photography</a>
+      <a href="#film">Film</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- =================================================================
+       OPENING PHOTO + INTRO
+       ================================================================= -->
+  <div class="wrap hero">
+    <figure>
+      <!-- EDIT (opening photo): To swap this photo, upload a new one to the
+           "images" folder named exactly  hero-soul-slinger.jpg
+           (it replaces the old one; no need to touch this line).
+           The alt="..." text describes the photo for blind visitors. -->
+      <img src="images/hero-soul-slinger.jpg" alt="A climber on Soul Slinger, a granite boulder near Bishop, California, below snow-capped mountains">
+      <figcaption>
+        <span class="label">Photograph by Madeleine Louisell</span>
+        <!-- EDIT (opening photo caption): -->
+        <span class="label">Soul Slinger (V9) · Bishop, CA</span>
+      </figcaption>
+    </figure>
+
+    <div class="intro">
+      <h1>Madeleine<br>Louisell</h1>
+      <div>
+        <!-- EDIT (intro): Your 1–2 sentence introduction. Make it sound like you! -->
+        <p class="lede">Reporter, photographer and filmmaker in Colorado Springs. I write for The Catalyst and spend the rest of my time behind a camera, usually somewhere outside.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- =================================================================
+       WRITING
+       Each story is one block from "START OF STORY" to "END OF STORY".
+       To add a new story: copy one whole block (START through END),
+       paste it right below the "NEWEST STORIES GO HERE" line, then change
+       the date, headline, link and quote. Newest stories go at the top.
+       ================================================================= -->
+  <section class="block wrap" id="writing">
+    <div class="block-head">
+      <h2>Writing</h2>
+      <span class="label">Selected reporting</span>
+    </div>
+
+    <!-- NEWEST STORIES GO HERE -->
+
+    <!-- ===== START OF STORY ===== -->
+    <article class="story">
+      <!-- EDIT: Publication, date, section. Each <br> starts a new line. -->
+      <div class="meta label">The Catalyst<br>Dec 10, 2026<br>Arts &amp; Entertainment</div>
+      <div>
+        <!-- EDIT: The link goes inside href="..." (it appears twice: headline and "Read the story"). -->
+        <h3><a href="https://thecatalystnews.com/2026/12/10/reel-rock-20-how-climbing-films-can-foster-land-stewardship-education/">‘Reel Rock 20’: How Climbing Films Can Foster Land Stewardship Education</a></h3>
+        <a class="read" href="https://thecatalystnews.com/2026/12/10/reel-rock-20-how-climbing-films-can-foster-land-stewardship-education/">Read the story →</a>
+      </div>
+      <!-- EDIT: Pull quote, then who said it. -->
+      <blockquote>“What Reel Rock can bring to the table is the brand recognition and the films that get people in the door.”<cite class="label">Greg Laut, Reel Rock tour director</cite></blockquote>
+    </article>
+    <!-- ===== END OF STORY ===== -->
+
+    <!-- ===== START OF STORY ===== -->
+    <article class="story">
+      <div class="meta label">The Catalyst<br>Nov 20, 2026<br>News</div>
+      <div>
+        <h3><a href="https://thecatalystnews.com/2026/11/20/jessica-killin-becomes-first-democrat-elected-to-colorados-5th-congressional-district/">Jessica Killin Becomes First Democrat Elected to Colorado’s 5th Congressional District</a></h3>
+        <a class="read" href="https://thecatalystnews.com/2026/11/20/jessica-killin-becomes-first-democrat-elected-to-colorados-5th-congressional-district/">Read the story →</a>
+      </div>
+      <blockquote>“We need to restore integrity to the government.”<cite class="label">Jessica Killin</cite></blockquote>
+    </article>
+    <!-- ===== END OF STORY ===== -->
+
+    <!-- ===== START OF STORY ===== -->
+    <article class="story">
+      <div class="meta label">The Catalyst<br>Nov 6, 2026<br>News</div>
+      <div>
+        <h3><a href="https://thecatalystnews.com/2026/11/06/inside-jessica-killins-election-night-watch-party/">Inside Jessica Killin’s Election Night Watch Party</a></h3>
+        <a class="read" href="https://thecatalystnews.com/2026/11/06/inside-jessica-killins-election-night-watch-party/">Read the story →</a>
+      </div>
+      <blockquote>“She is here to listen, and learn, and collaborate.”<cite class="label">Kimberly Gold, City Council, District 4</cite></blockquote>
+    </article>
+    <!-- ===== END OF STORY ===== -->
+
+    <!-- ===== START OF AUDIO STORY ===== -->
+    <article class="story">
+      <!-- EDIT (audio story): Replace [Outlet / class] with where it aired or what it was for. -->
+      <div class="meta label">Audio story<br>[Outlet / class]<br>5:52</div>
+      <div>
+        <!-- EDIT (audio story): Title, and a one-sentence description. -->
+        <h3>[Audio story title]</h3>
+        <p class="story-note">[One sentence on what the piece is about.]</p>
+      </div>
+      <!-- To swap the audio file, upload a new one to the "audio" folder named exactly  audio-story.mp3 -->
+      <div class="audio"><audio controls preload="none" src="audio/audio-story.mp3"></audio></div>
+    </article>
+    <!-- ===== END OF AUDIO STORY ===== -->
+  </section>
+
+
+  <!-- =================================================================
+       PHOTOGRAPHY
+       To SWAP a photo: upload a new photo to the "images" folder with the
+       exact same file name as the one you're replacing (see the name in
+       each src="..." below). You don't need to edit this file at all.
+       To change a CAPTION: edit the words in the <figcaption> line.
+       ================================================================= -->
+  <section class="block wrap" id="photography">
+    <div class="block-head">
+      <h2>Photography</h2>
+      <!-- EDIT: e.g. "35mm · 2024–2026" -->
+      <span class="label">35mm · [years]</span>
+    </div>
+
+    <div class="photos">
+      <!-- PHOTO 1: friends and a dog at camp in the pines -->
+      <figure class="p1">
+        <img src="images/photo-1-camp.jpg" alt="Three friends and a dog at a campsite among pine trees">
+        <!-- EDIT (photo 1 caption): -->
+        <figcaption class="label">[Caption · Location]</figcaption>
+      </figure>
+
+      <!-- PHOTO 2: Sonia, close up on Soul Slinger -->
+      <figure class="p2">
+        <img src="images/photo-2-sonia.jpg" alt="Sonia reaching up Soul Slinger, a sunlit boulder in Bishop, California">
+        <!-- EDIT (photo 2 caption): -->
+        <figcaption class="label">Sonia on Soul Slinger (V9) · Bishop, CA</figcaption>
+      </figure>
+
+      <!-- PHOTO 3: climber on a big boulder, friends watching below -->
+      <figure class="p3">
+        <img src="images/photo-3-spotters.jpg" alt="A climber high on a boulder while friends watch from the crash pads below">
+        <!-- EDIT (photo 3 caption): -->
+        <figcaption class="label">[Caption · Location]</figcaption>
+      </figure>
+
+      <!-- PHOTO 4: forest bouldering crowd (lead photo of the Reel Rock story) -->
+      <figure class="p4">
+        <img src="images/photo-4-forest.jpg" alt="A climber on an overhanging boulder in a pine forest, a crowd watching">
+        <!-- EDIT (photo 4 caption): replace [Location] -->
+        <figcaption class="label">[Location] · Lead photo for <a href="https://thecatalystnews.com/2026/12/10/reel-rock-20-how-climbing-films-can-foster-land-stewardship-education/">“Reel Rock 20,”</a> The Catalyst</figcaption>
+      </figure>
+
+      <!-- PHOTO 5: beach, striped red towel -->
+      <figure class="p5">
+        <img src="images/photo-5-beach-towel.jpg" alt="A young man drying his hair with a red and white striped towel on an overcast beach">
+        <!-- EDIT (photo 5 caption): -->
+        <figcaption class="label">[Caption · Location]</figcaption>
+      </figure>
+
+      <!-- PHOTO 6: friends sitting in a parking lot by the car -->
+      <figure class="p6">
+        <img src="images/photo-6-parking-lot.jpg" alt="Four friends sitting on the asphalt beside an open car hatchback, pine forest behind">
+        <!-- EDIT (photo 6 caption): -->
+        <figcaption class="label">[Caption · Location]</figcaption>
+      </figure>
+
+      <!-- PHOTO 7: sunlight through window curtains -->
+      <figure class="p7">
+        <img src="images/photo-7-window.jpg" alt="Low sun through patterned curtains tied back from a window">
+        <!-- EDIT (photo 7 caption): -->
+        <figcaption class="label">[Caption · Location]</figcaption>
+      </figure>
+
+      <!-- PHOTO 8: polka-dot blanket against the sky -->
+      <figure class="p8">
+        <img src="images/photo-8-beach-blanket.jpg" alt="A woman shaking out a polka-dot blanket against a white sky while a friend looks on">
+        <!-- EDIT (photo 8 caption): -->
+        <figcaption class="label">[Caption · Location]</figcaption>
+      </figure>
+    </div>
+  </section>
+
+
+  <!-- =================================================================
+       FILM
+       ================================================================= -->
+  <section class="film" id="film">
+    <div class="wrap">
+      <div class="block-head">
+        <h2>Film</h2>
+        <span class="label">Documentary</span>
+      </div>
+      <div class="film-grid">
+        <div class="player">
+          <!-- EDIT (video): Once your film is on YouTube or Vimeo:
+               1. On the video's page, click Share, then Embed, and copy the code
+                  (it starts with <iframe).
+               2. Delete the <span>...</span> line just below this note.
+               3. Paste the code in its place.
+               (Or just send the link to Isaac.) -->
+          <span>Video coming soon</span>
+        </div>
+        <div>
+          <!-- EDIT (film details): type and length, title, and a short description. -->
+          <span class="label">Short documentary · 5 min</span>
+          <h3>[Film title]</h3>
+          <p>[Two or three sentences about the film: what it's about, where you shot it, and why you made it.]</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =================================================================
+       ABOUT
+       ================================================================= -->
+  <section class="block wrap" id="about">
+    <div class="block-head">
+      <h2>About</h2>
+      <!-- Résumé: upload your résumé to the main folder (next to this file),
+           named exactly  resume.pdf  and this link starts working. -->
+      <a class="label" href="resume.pdf">Résumé (PDF) →</a>
+    </div>
+    <div class="about-grid">
+      <!-- Headshot: upload a photo to the "images" folder named exactly
+           headshot.jpg  and it appears here automatically. -->
+      <div class="portrait label">
+        Headshot<br>coming soon
+        <img src="images/headshot.jpg" alt="Madeleine Louisell" onerror="this.remove()">
+      </div>
+      <div>
+        <!-- EDIT (bio, big first line): One or two sentences about who you are. -->
+        <p class="big">[A short bio in your own voice: where you're from, what you study, what draws you to the stories you tell.]</p>
+        <!-- EDIT (bio, details): Add more paragraphs by copying a whole <p>...</p> line. -->
+        <p>Madeleine reports for The Catalyst, where she has covered Colorado’s 5th Congressional District race and the climbing community. [Your degree, graduation date, and what kind of work you’re looking for next.]</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+<!-- =====================================================================
+     FOOTER (bottom of the page)
+     ===================================================================== -->
+<footer>
+  <div class="wrap">
+    <div class="contact">
+      <span class="label">Get in touch</span><br>
+      <!-- EDIT (email): If it changes, update it in BOTH places on this line
+           (after mailto: and between the > <). -->
+      <a href="mailto:madeleinelouisell@gmail.com">madeleinelouisell@gmail.com</a>
+    </div>
+    <div class="links">
+      <!-- EDIT (social links): Paste your profile link inside href="...".
+           Don't want one? Delete that whole line. -->
+      <a href="[paste LinkedIn link here]">LinkedIn</a>
+      <a href="[paste Instagram link here]">Instagram</a>
+      <span class="label">© 2026</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
