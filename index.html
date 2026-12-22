@@ -182,11 +182,11 @@
     </div>
 
     <div class="photos">
-      <!-- PHOTO 1: climber on Soul Slinger -->
+      <!-- PHOTO 1: friends and a dog at camp in the pines -->
       <figure class="p1">
-        <img src="images/hero-soul-slinger.jpg" alt="A climber on Soul Slinger, a granite boulder near Bishop, California, below snow-capped mountains">
+        <img src="images/photo-1-camp.jpg" alt="Three friends and a dog at a campsite among pine trees">
         <!-- EDIT (photo 1 caption): -->
-        <figcaption class="label">Soul Slinger (V9) · Bishop, CA</figcaption>
+        <figcaption class="label">Friends in the Forest · Hoosier Pass, CO</figcaption>
       </figure>
 
       <!-- PHOTO 2: Sonia, close up on Soul Slinger -->
@@ -331,8 +331,15 @@
       caption: figure.querySelector("figcaption").textContent.trim()
     };
   });
-  const openingPhotoIndexes = [0, 4, 5];
-  const slides = openingPhotoIndexes.map(index => gallerySlides[index]);
+  const openingPhotoIndexes = [4, 5];
+  const slides = [
+    {
+      src: heroPhoto.getAttribute("src"),
+      alt: heroPhoto.alt,
+      caption: heroCaption.textContent.trim()
+    },
+    ...openingPhotoIndexes.map(index => gallerySlides[index])
+  ];
   let currentSlide = 0;
   heroCount.textContent = `1 / ${slides.length}`;
 
