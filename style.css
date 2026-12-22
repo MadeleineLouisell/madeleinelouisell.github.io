@@ -131,8 +131,8 @@ section.block { padding-bottom: 6rem; }
 .p6 { grid-column: 9 / 13; margin-top: 6rem; }
 .p7 { grid-column: 2 / 7; align-self: start; }
 .p8 { grid-column: 7 / 13; margin-top: -4rem; }
-.p9 { grid-column: 1 / 7; }
-.p10 { grid-column: 7 / 13; }
+.p9 { grid-column: 2 / 6; }
+.p10 { grid-column: 8 / 12; }
 
 /* ---------- film ---------- */
 .film { background: #000; color: #e9e3d6; padding: 5rem 0 6rem; margin-bottom: 6rem; }
