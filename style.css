@@ -57,8 +57,22 @@ nav a:hover { color: var(--rust); }
 
 /* ---------- opening photo + intro ---------- */
 .hero { margin-top: 2rem; }
+.hero-visual { position: relative; }
 .hero img { aspect-ratio: 16 / 8; object-fit: cover; object-position: center 60%; }
 .hero figcaption { margin-top: .6rem; display: flex; justify-content: space-between; gap: 1rem; }
+.hero-controls {
+  position: absolute; right: 1rem; bottom: 1rem;
+  display: flex; align-items: center; gap: .5rem;
+  padding: .35rem; background: rgba(242, 237, 227, .92);
+}
+.hero-controls button {
+  width: 2.5rem; height: 2.5rem; border: 1px solid var(--rule);
+  background: transparent; color: var(--ink); font: inherit; line-height: 1;
+  cursor: pointer;
+}
+.hero-controls button:hover { border-color: var(--rust); color: var(--rust); }
+.hero-controls button:focus-visible { outline: 2px solid var(--rust); outline-offset: 2px; }
+.hero-count { min-width: 3.5rem; text-align: center; }
 .intro {
   display: grid; grid-template-columns: 1fr 1.6fr; gap: 3rem;
   margin: 4.5rem 0 6rem;
@@ -164,6 +178,7 @@ footer .links a:hover { color: var(--rust); }
   nav { width: 100%; justify-content: space-between; gap: .5rem; }
   nav a { font-size: .7rem; }
   .hero img { aspect-ratio: 4 / 3; }
+  .hero-controls { right: .6rem; bottom: .6rem; }
   .hero figcaption { flex-direction: column; gap: .2rem; }
   .intro, .story, .film-grid, .about-grid { grid-template-columns: 1fr; gap: 1.25rem; }
   .intro > *, .story > *, .film-grid > *, .about-grid > * { min-width: 0; }

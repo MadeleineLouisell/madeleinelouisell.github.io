@@ -65,15 +65,20 @@
        ================================================================= -->
   <div class="wrap hero">
     <figure>
-      <!-- EDIT (opening photo): To swap this photo, upload a new one to the
-           "images" folder named exactly  hero-soul-slinger.jpg
-           (it replaces the old one; no need to touch this line).
-           The alt="..." text describes the photo for blind visitors. -->
-      <img src="images/hero-soul-slinger.jpg" alt="A climber on Soul Slinger, a granite boulder near Bishop, California, below snow-capped mountains">
+      <div class="hero-visual">
+        <!-- EDIT (opening photo): Replace this image to change the first
+             photo. The opening photo also cycles through the Photography
+             images below. The alt text describes the photo for blind visitors. -->
+        <img class="hero-photo" src="images/hero-soul-slinger.jpg" alt="A climber on Soul Slinger, a granite boulder near Bishop, California, below snow-capped mountains">
+        <div class="hero-controls" role="group" aria-label="Opening photo controls">
+          <button class="hero-previous" type="button" aria-label="Previous opening photo">‹</button>
+          <span class="hero-count label" aria-live="polite">1 / 9</span>
+          <button class="hero-next" type="button" aria-label="Next opening photo">›</button>
+        </div>
+      </div>
       <figcaption>
         <span class="label">Photograph by Madeleine Louisell</span>
-        <!-- EDIT (opening photo caption): -->
-        <span class="label">Soul Slinger (V9) · Bishop, CA</span>
+        <span class="hero-caption label">Soul Slinger (V9) · Bishop, CA</span>
       </figcaption>
     </figure>
 
@@ -312,6 +317,59 @@
     </div>
   </div>
 </footer>
+
+<script>
+  const heroPhoto = document.querySelector(".hero-photo");
+  const heroCaption = document.querySelector(".hero-caption");
+  const heroCount = document.querySelector(".hero-count");
+  const gallerySlides = Array.from(document.querySelectorAll(".photos figure")).map(figure => {
+    const image = figure.querySelector("img");
+    return {
+      src: image.getAttribute("src"),
+      alt: image.alt,
+      caption: figure.querySelector("figcaption").textContent.trim()
+    };
+  });
+  const slides = [
+    {
+      src: heroPhoto.getAttribute("src"),
+      alt: heroPhoto.alt,
+      caption: heroCaption.textContent.trim()
+    },
+    ...gallerySlides
+  ];
+  let currentSlide = 0;
+  heroCount.textContent = `1 / ${slides.length}`;
+
+  function showSlide(index) {
+    currentSlide = (index + slides.length) % slides.length;
+    const slide = slides[currentSlide];
+    heroPhoto.src = slide.src;
+    heroPhoto.alt = slide.alt;
+    heroCaption.textContent = slide.caption;
+    heroCount.textContent = `${currentSlide + 1} / ${slides.length}`;
+  }
+
+  document.querySelector(".hero-previous").addEventListener("click", () => showSlide(currentSlide - 1));
+  document.querySelector(".hero-next").addEventListener("click", () => showSlide(currentSlide + 1));
+
+  const heroVisual = document.querySelector(".hero-visual");
+  let touchStart;
+  heroVisual.addEventListener("touchstart", event => {
+    const touch = event.touches[0];
+    touchStart = { x: touch.clientX, y: touch.clientY };
+  }, { passive: true });
+  heroVisual.addEventListener("touchend", event => {
+    if (!touchStart) return;
+    const touch = event.changedTouches[0];
+    const deltaX = touch.clientX - touchStart.x;
+    const deltaY = touch.clientY - touchStart.y;
+    touchStart = null;
+    if (Math.abs(deltaX) > 50 && Math.abs(deltaX) > Math.abs(deltaY)) {
+      showSlide(currentSlide + (deltaX < 0 ? 1 : -1));
+    }
+  }, { passive: true });
+</script>
 
 </body>
 </html>

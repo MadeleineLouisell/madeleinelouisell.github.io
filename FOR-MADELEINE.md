@@ -74,7 +74,7 @@ You don't need to touch any code. Upload a new photo **with the exact same name*
 
 | Where it shows | File name |
 |---|---|
-| Big photo at the top | `hero-soul-slinger.jpg` |
+| First photo at the top | `hero-soul-slinger.jpg` |
 | Photo 1: camp in the pines | `photo-1-camp.jpg` |
 | Photo 2: Sonia on Soul Slinger | `photo-2-sonia.jpg` |
 | Photo 3: spotters watching | `photo-3-spotters.jpg` |
@@ -94,6 +94,11 @@ You don't need to touch any code. Upload a new photo **with the exact same name*
 Aim for under about 1 MB per photo.
 
 When you swap a photo, update its caption too (see [Change any words](#change-any-words-captions-bio-intro)).
+
+The opening photo has arrow buttons, and you can swipe it left or right on a
+phone. It starts with `hero-soul-slinger.jpg`, then cycles through the photos
+in the Photography section. Changing a photo or caption there also updates
+what appears in the opening slideshow.
 
 ---
 
