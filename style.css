@@ -10,7 +10,6 @@
   --muted: #6d665b;   /* small grey labels */
   --rule: #cfc6b4;    /* thin divider lines */
   --rust: #9c4a26;    /* accent color (links, quote lines) */
-  --navy: #071b33;    /* Dark navy Film section background */
   --serif: "Newsreader", Georgia, serif;
   --sans: "Work Sans", system-ui, sans-serif;
 }
@@ -120,7 +119,7 @@ section.block { padding-bottom: 6rem; }
 .p8 { grid-column: 7 / 13; margin-top: -4rem; }
 
 /* ---------- film ---------- */
-.film { background: var(--navy); color: #e9e3d6; padding: 5rem 0 6rem; margin-bottom: 6rem; }
+.film { background: #000; color: #e9e3d6; padding: 5rem 0 6rem; margin-bottom: 6rem; }
 .film .block-head { border-color: #e9e3d6; }
 .film .label { color: #a9ad9c; }
 .film-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 3rem; align-items: start; }
