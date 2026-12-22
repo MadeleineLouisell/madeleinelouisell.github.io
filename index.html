@@ -67,18 +67,19 @@
     <figure>
       <div class="hero-visual">
         <!-- EDIT (opening photo): Replace this image to change the first
-             photo. The opening photo also cycles through the Photography
-             images below. The alt text describes the photo for blind visitors. -->
-        <img class="hero-photo" src="images/hero-soul-slinger.jpg" alt="A climber on Soul Slinger, a granite boulder near Bishop, California, below snow-capped mountains">
+             photo. The opening carousel also includes the first, fifth,
+             and sixth photos from the Photography section. The alt text
+             describes the photo for blind visitors. -->
+        <img class="hero-photo" src="images/photo-1-camp.jpg" alt="Three friends and a dog at a campsite among pine trees">
         <div class="hero-controls" role="group" aria-label="Opening photo controls">
           <button class="hero-previous" type="button" aria-label="Previous opening photo">‹</button>
-          <span class="hero-count label" aria-live="polite">1 / 9</span>
+          <span class="hero-count label" aria-live="polite">1 / 3</span>
           <button class="hero-next" type="button" aria-label="Next opening photo">›</button>
         </div>
       </div>
       <figcaption>
         <span class="label">Photograph by Madeleine Louisell</span>
-        <span class="hero-caption label">Soul Slinger (V9) · Bishop, CA</span>
+        <span class="hero-caption label">Friends in the Forest · Hoosier Pass, CO</span>
       </figcaption>
     </figure>
 
@@ -330,14 +331,8 @@
       caption: figure.querySelector("figcaption").textContent.trim()
     };
   });
-  const slides = [
-    {
-      src: heroPhoto.getAttribute("src"),
-      alt: heroPhoto.alt,
-      caption: heroCaption.textContent.trim()
-    },
-    ...gallerySlides
-  ];
+  const openingPhotoIndexes = [0, 4, 5];
+  const slides = openingPhotoIndexes.map(index => gallerySlides[index]);
   let currentSlide = 0;
   heroCount.textContent = `1 / ${slides.length}`;
 
