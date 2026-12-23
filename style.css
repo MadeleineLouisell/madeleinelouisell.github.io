@@ -57,8 +57,15 @@ nav a:hover { color: var(--rust); }
 
 /* ---------- opening photo + intro ---------- */
 .hero { margin-top: 2rem; }
-.hero-visual { position: relative; }
+.hero-visual { position: relative; overflow: hidden; }
 .hero img { aspect-ratio: 16 / 8; object-fit: cover; object-position: center 60%; }
+.hero .hero-photo { position: relative; transition: transform .65s ease; }
+.hero .hero-photo-next {
+  position: absolute; inset: 0; height: 100%; aspect-ratio: auto;
+  transform: translateX(100%); transition: transform .65s ease;
+}
+.hero-visual.is-transitioning .hero-photo { transform: translateX(-100%); }
+.hero-visual.is-transitioning .hero-photo-next { transform: translateX(0); }
 .hero figcaption { margin-top: .6rem; display: flex; justify-content: space-between; gap: 1rem; }
 .hero-controls { display: none; }
 .hero-controls button {
@@ -184,4 +191,8 @@ footer .links a {
   .photos { grid-template-columns: 1fr; }
   .portrait { aspect-ratio: 1; max-width: 60%; }
   footer .contact a { font-size: 1.25rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero .hero-photo, .hero .hero-photo-next { transition: none; }
 }
