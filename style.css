@@ -160,6 +160,15 @@ footer .contact a { font-size: 1.6rem; text-decoration: none; border-bottom: 1px
 footer .links { display: flex; gap: 1.5rem; align-items: baseline; }
 footer .links a { font-family: var(--sans); font-size: .8rem; text-decoration: none; color: var(--muted); }
 footer .links a:hover { color: var(--rust); }
+footer {
+  background: navy;
+  color: white;
+  border-top: none;
+}
+footer .label,
+footer .links a {
+  color: white;
+}
 
 /* ---------- phones ---------- */
 @media (max-width: 760px) {
