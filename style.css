@@ -60,11 +60,7 @@ nav a:hover { color: var(--rust); }
 .hero-visual { position: relative; }
 .hero img { aspect-ratio: 16 / 8; object-fit: cover; object-position: center 60%; }
 .hero figcaption { margin-top: .6rem; display: flex; justify-content: space-between; gap: 1rem; }
-.hero-controls {
-  position: absolute; right: 1rem; bottom: 1rem;
-  display: flex; align-items: center; gap: .5rem;
-  padding: .35rem; background: rgba(242, 237, 227, .92);
-}
+.hero-controls { display: none; }
 .hero-controls button {
   width: 2.5rem; height: 2.5rem; border: 1px solid var(--rule);
   background: transparent; color: var(--ink); font: inherit; line-height: 1;
