@@ -71,10 +71,8 @@
              and sixth photos from the Photography section. The alt text
              describes the photo for blind visitors. -->
         <img class="hero-photo" src="images/hero-soul-slinger.jpg" alt="A climber on Soul Slinger, a granite boulder near Bishop, California, below snow-capped mountains">
-        <div class="hero-controls" role="group" aria-label="Opening photo controls">
-          <button class="hero-previous" type="button" aria-label="Previous opening photo">‹</button>
+        <div class="hero-controls">
           <span class="hero-count label" aria-live="polite">1 / 3</span>
-          <button class="hero-next" type="button" aria-label="Next opening photo">›</button>
         </div>
       </div>
       <figcaption>
@@ -367,25 +365,9 @@
     heroCount.textContent = `${currentSlide + 1} / ${slides.length}`;
   }
 
-  document.querySelector(".hero-previous").addEventListener("click", () => showSlide(currentSlide - 1));
-  document.querySelector(".hero-next").addEventListener("click", () => showSlide(currentSlide + 1));
-
-  const heroVisual = document.querySelector(".hero-visual");
-  let touchStart;
-  heroVisual.addEventListener("touchstart", event => {
-    const touch = event.touches[0];
-    touchStart = { x: touch.clientX, y: touch.clientY };
-  }, { passive: true });
-  heroVisual.addEventListener("touchend", event => {
-    if (!touchStart) return;
-    const touch = event.changedTouches[0];
-    const deltaX = touch.clientX - touchStart.x;
-    const deltaY = touch.clientY - touchStart.y;
-    touchStart = null;
-    if (Math.abs(deltaX) > 50 && Math.abs(deltaX) > Math.abs(deltaY)) {
-      showSlide(currentSlide + (deltaX < 0 ? 1 : -1));
-    }
-  }, { passive: true });
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    window.setInterval(() => showSlide(currentSlide + 1), 5000);
+  }
 </script>
 
 </body>
