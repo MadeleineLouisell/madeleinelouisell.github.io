@@ -161,7 +161,7 @@ footer .links { display: flex; gap: 1.5rem; align-items: baseline; }
 footer .links a { font-family: var(--sans); font-size: .8rem; text-decoration: none; color: var(--muted); }
 footer .links a:hover { color: var(--rust); }
 footer {
-  background: navy;
+  background: #0b1f3a; 
   color: white;
   border-top: none;
 }
