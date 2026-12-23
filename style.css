@@ -116,23 +116,12 @@ section.block { padding-bottom: 6rem; }
 
 /* ---------- photography ---------- */
 .photos {
-  display: grid; grid-template-columns: repeat(12, 1fr);
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
   column-gap: 1.25rem; row-gap: 2.5rem;
 }
 .photos figcaption { margin-top: .5rem; }
 .photos figcaption a { color: inherit; }
-/* Placement of each photo in the uneven grid (12 columns wide) */
-.p1 { grid-column: 1 / 9; }
-.p2 { grid-column: 9 / 13; align-self: end; }
-.p2 img { aspect-ratio: 4 / 5; object-fit: cover; object-position: 40% center; }
-.p3 { grid-column: 2 / 7; }
-.p4 { grid-column: 7 / 13; margin-top: 5rem; }
-.p5 { grid-column: 1 / 8; }
-.p6 { grid-column: 9 / 13; margin-top: 6rem; }
-.p7 { grid-column: 2 / 7; align-self: start; }
-.p8 { grid-column: 7 / 13; margin-top: -4rem; }
-.p9 { grid-column: 2 / 6; }
-.p10 { grid-column: 8 / 12; }
+.photos img { aspect-ratio: 4 / 3; object-fit: cover; }
 
 /* ---------- film ---------- */
 .film { background: #000; color: #e9e3d6; padding: 5rem 0 6rem; margin-bottom: 6rem; }
@@ -184,8 +173,7 @@ footer .links a:hover { color: var(--rust); }
   .hero figcaption { flex-direction: column; gap: .2rem; }
   .intro, .story, .film-grid, .about-grid { grid-template-columns: 1fr; gap: 1.25rem; }
   .intro > *, .story > *, .film-grid > *, .about-grid > * { min-width: 0; }
-  .photos > figure { grid-column: 1 / -1 !important; margin-top: 0 !important; }
-  .p2 img { aspect-ratio: auto; }
+  .photos { grid-template-columns: 1fr; }
   .portrait { aspect-ratio: 1; max-width: 60%; }
   footer .contact a { font-size: 1.25rem; }
 }
