@@ -146,7 +146,7 @@ section.block { padding-bottom: 6rem; }
 /* Once images/headshot.jpg is uploaded it covers the dashed placeholder */
 .portrait img {
   position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
-  transform: scale(1.6) translateY(10%);
+  transform: scale(1.6) translate(2.5%, 10%);
 }
 .about-grid p + p { margin-top: 1rem; }
 .about-grid .big { font-size: 1.5rem; font-weight: 300; line-height: 1.35; }
