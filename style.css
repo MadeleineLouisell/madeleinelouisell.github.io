@@ -156,7 +156,7 @@ section.block { padding-bottom: 6rem; }
 /* ---------- footer ---------- */
 footer { border-top: 1px solid var(--rule); padding: 2.5rem 0 3rem; }
 footer .wrap { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 1rem; }
-footer .contact a { font-size: 1.4rem; text-decoration: none; border-bottom: 1px solid var(--rust); }
+footer .contact a { font-size: 1.2rem; text-decoration: none; border-bottom: 1px solid var(--rust); }
 footer .links { display: flex; gap: 1.5rem; align-items: baseline; }
 footer .links a { font-family: var(--sans); font-size: .8rem; text-decoration: none; color: var(--muted); }
 footer .links a:hover { color: var(--rust); }
