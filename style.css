@@ -180,7 +180,7 @@ footer .links a {
   .hero-controls { right: .6rem; bottom: .6rem; }
   .hero figcaption { flex-direction: column; gap: .2rem; }
   .intro, .story, .film-grid, .about-grid { grid-template-columns: 1fr; gap: 1.25rem; }
-  .intro > *, .story > *, .film-grid > *, .about-grid > * { min-width: 0; }
+  .intro > *, .story > *, .story .audio { grid-column: 1; } .film-grid > *, .about-grid > * { min-width: 0; }
   .photos { grid-template-columns: 1fr; }
   .portrait { aspect-ratio: 1; max-width: 60%; }
   footer .contact a { font-size: 1.25rem; }
