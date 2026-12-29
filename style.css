@@ -146,7 +146,7 @@ section.block { padding-bottom: 6rem; }
     transform: scale(1.5); /* Enlarges the image by 50% */
   }
 
-<img src="your-image.jpg" class="zoom-image" alt="Description">
+<class="zoom-image" alt="Description">
 
 /* ---------- about ---------- */
 .about-grid { display: grid; grid-template-columns: minmax(0, .8fr) 1.6fr; gap: 3rem; align-items: start; }
