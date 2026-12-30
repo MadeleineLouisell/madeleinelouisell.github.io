@@ -10,6 +10,7 @@
   --muted: #6d665b;   /* small grey labels */
   --rule: #cfc6b4;    /* thin divider lines */
   --rust: #9c4a26;    /* accent color (links, quote lines) */
+  --forest: #228b22;  /* forest green for section headers */
   --serif: "Newsreader", Georgia, serif;
   --sans: "Work Sans", system-ui, sans-serif;
 }
@@ -51,7 +52,7 @@ header .wrap {
 nav { display: flex; gap: 1.75rem; }
 nav a {
   font-family: var(--sans); font-size: .8rem; font-weight: 700; letter-spacing: .08em;
-  text-transform: uppercase; text-decoration: none; color: var(--muted);
+  text-transform: uppercase; text-decoration: none; color: var(--forest);
 }
 nav a:hover { color: var(--rust); }
 
@@ -89,7 +90,7 @@ section.block { padding-bottom: 6rem; }
   border-top: 1.5px solid var(--ink);
   padding-top: .8rem; margin-bottom: 2.5rem;
 }
-.block-head h2 { font-size: 1.6rem; font-weight: 400; font-style: italic; }
+.block-head h2 { font-size: 1.6rem; font-weight: 400; font-style: italic; color: var(--forest); }
 
 /* ---------- writing ---------- */
 .story {
