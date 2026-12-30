@@ -119,16 +119,14 @@ section.block { padding-bottom: 6rem; }
 .photos figcaption a { color: inherit; }
 .photos img { aspect-ratio: 4 / 3; object-fit: cover; }
 
- .zoom-image {
-    transition: transform 0.3s ease;
-    width: 300px;
-  }
+.zoom-image {
+  transition: transform 0.3s ease;
+  width: 300px;
+}
 
-  .zoom-image:hover {
-    transform: scale(1.5); /* Enlarges the image by 50% */
-  }
-
-<class="zoom-image" alt="Description">
+.zoom-image:hover {
+  transform: scale(1.5); /* Enlarges the image by 50% */
+}
 
 /* ---------- film ---------- */
 .film { background: #000; color: #e9e3d6; padding: 5rem 0 6rem; margin-bottom: 6rem; }
