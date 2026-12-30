@@ -13,6 +13,7 @@ After you save a change, it shows up on your live site in **1–2 minutes**. If 
 | File / folder | What it is | Do you edit it? |
 |---|---|---|
 | `index.html` | All the **words and links** on your site | **Yes:** captions, bio, articles |
+| `photography.html` | Climbing and lifestyle photo galleries | Yes: captions and categories |
 | `images/` | All your **photos** | **Yes:** upload photos here |
 | `audio/` | Your audio story | Only to swap the audio file |
 | `style.css` | Colors, fonts, layout | No |
@@ -99,6 +100,13 @@ The opening photo has arrow buttons, and you can swipe it left or right on a
 phone. It starts with `hero-soul-slinger.jpg`, then cycles through the photos
 in the Photography section. Changing a photo or caption there also updates
 what appears in the opening slideshow.
+
+The **CLIMBING** and **LIFESTYLE** buttons on the first two photography images
+open matching sections on `photography.html`. The buttons stay in the same
+browser tab. The homepage keeps those two images; photos 3–14 are in the
+gallery. Photos 12 and 13 are in Lifestyle, and the rest are in Climbing.
+To update the gallery, edit the matching section and photo captions in
+`photography.html`.
 
 ---
 

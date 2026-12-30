@@ -118,6 +118,25 @@ section.block { padding-bottom: 6rem; }
 .photos figcaption { margin-top: .5rem; }
 .photos figcaption a { color: inherit; }
 .photos img { aspect-ratio: 4 / 3; object-fit: cover; }
+.photo-visual { position: relative; }
+.photo-category-link {
+  position: absolute; top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  padding: .65rem 1rem;
+  border: 1px solid rgba(255, 255, 255, .8);
+  background: rgba(11, 31, 58, .78);
+  color: #fff; font-family: var(--sans); font-size: .8rem; font-weight: 700;
+  letter-spacing: .1em; text-transform: uppercase; text-decoration: none;
+  white-space: nowrap;
+}
+.photo-category-link:hover { background: var(--rust); }
+.photo-category-link:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.gallery-page { padding-top: 2rem; }
+.gallery-title { margin-bottom: 3rem; }
+.gallery-title h1 { font-size: clamp(2.6rem, 5vw, 4.2rem); font-weight: 400; line-height: 1.02; }
+.gallery-back { display: inline-block; margin-top: 1rem; color: var(--rust); text-decoration: none; }
+.gallery-back:hover { text-decoration: underline; }
+.gallery-section { scroll-margin-top: 5rem; }
 
 /* ---------- film ---------- */
 .film { background: #000; color: #e9e3d6; padding: 5rem 0 6rem; margin-bottom: 6rem; }
