@@ -118,10 +118,10 @@ section.block { padding-bottom: 6rem; }
 .photos figcaption { margin-top: .5rem; }
 .photos figcaption a { color: inherit; }
 .photos img { aspect-ratio: 4 / 3; object-fit: cover; }
+.photos figure:hover { z-index: 1; }
 
 .zoom-image {
   transition: transform 0.3s ease;
-  width: 300px;
 }
 
 .zoom-image:hover {
