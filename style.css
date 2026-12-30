@@ -48,7 +48,7 @@ header .wrap {
   display: flex; align-items: baseline; justify-content: space-between;
   padding-top: .9rem; padding-bottom: .9rem;
 }
-.name-mark { font-size: 1.15rem; font-weight: 500; text-decoration: none; letter-spacing: .01em; }
+.name-mark { color: var(--forest); font-size: 1.15rem; font-weight: 500; text-decoration: none; letter-spacing: .01em; }
 nav { display: flex; gap: 1.75rem; }
 nav a {
   font-family: var(--sans); font-size: .8rem; font-weight: 700; letter-spacing: .08em;
