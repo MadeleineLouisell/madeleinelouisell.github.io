@@ -193,3 +193,25 @@ footer .links a {
   .portrait { max-width: 60%; }
   footer .contact a { font-size: 1.25rem; }
 }
+
+/* Fade elements in as they scroll into view; opacity leaves layout unchanged.
+   The view timeline reverses naturally on scroll-up. */
+@keyframes scroll-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .intro,
+    .block-head,
+    .story,
+    .photos figure,
+    .film-grid > *,
+    .about-grid > * {
+      animation: scroll-fade linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 80%;
+    }
+  }
+}
