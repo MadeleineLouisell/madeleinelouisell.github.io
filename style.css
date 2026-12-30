@@ -149,13 +149,12 @@ section.block { padding-bottom: 6rem; }
 /* ---------- about ---------- */
 .about-grid { display: grid; grid-template-columns: minmax(0, .8fr) 1.6fr; gap: 3rem; align-items: start; }
 .portrait {
-  position: relative; aspect-ratio: 1 / 1; overflow: hidden; border: 1px dashed var(--muted);
+  position: relative; aspect-ratio: 2000 / 3017; overflow: hidden; border: 1px dashed var(--muted);
   display: grid; place-items: center; text-align: center; padding: 1rem;
 }
 /* Once images/headshot.jpg is uploaded it covers the dashed placeholder */
 .portrait img {
-  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
-  transform: scale(1.6) translate(2.5%, 10%);
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;
 }
 .about-grid p + p { margin-top: 1rem; }
 .about-grid .big { font-size: 1.5rem; font-weight: 300; line-height: 1.35; }
@@ -191,6 +190,6 @@ footer .links a {
   .intro, .story, .film-grid, .about-grid { grid-template-columns: 1fr; gap: 1.25rem; }
   .intro > *, .story > *, .story .audio { grid-column: 1; } .film-grid > *, .about-grid > * { min-width: 0; }
   .photos { grid-template-columns: 1fr; }
-  .portrait { aspect-ratio: 1; max-width: 60%; }
+  .portrait { max-width: 60%; }
   footer .contact a { font-size: 1.25rem; }
 }
