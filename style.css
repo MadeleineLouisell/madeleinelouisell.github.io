@@ -194,11 +194,11 @@ footer .links a {
   footer .contact a { font-size: 1.25rem; }
 }
 
-/* Fade elements in as they scroll into view; opacity and transform do not
-   change the page's layout. The view timeline reverses naturally on scroll-up. */
+/* Fade elements in as they scroll into view; opacity leaves layout unchanged.
+   The view timeline reverses naturally on scroll-up. */
 @keyframes scroll-fade {
-  from { opacity: 0; transform: translateY(1rem); }
-  to { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 @supports (animation-timeline: view()) {
