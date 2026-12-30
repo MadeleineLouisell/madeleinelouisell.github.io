@@ -48,13 +48,13 @@ header .wrap {
   display: flex; align-items: baseline; justify-content: space-between;
   padding-top: .9rem; padding-bottom: .9rem;
 }
-.name-mark { color: var(--forest); font-size: 1.15rem; font-weight: 500; text-decoration: none; letter-spacing: .01em; }
+.name-mark { color: var(--ink); font-size: 1.15rem; font-weight: 500; text-decoration: none; letter-spacing: .01em; }
 nav { display: flex; gap: 1.75rem; }
 nav a {
   font-family: var(--sans); font-size: .8rem; font-weight: 700; letter-spacing: .08em;
-  text-transform: uppercase; text-decoration: none; color: var(--forest);
+  text-transform: uppercase; text-decoration: none; color: var(--ink);
 }
-nav a:hover { color: var(--rust); }
+nav a:hover { color: var(--ink); }
 
 /* ---------- opening photo + intro ---------- */
 .hero { margin-top: 2rem; }
