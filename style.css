@@ -140,7 +140,7 @@ section.block { padding-bottom: 6rem; }
 /* ---------- about ---------- */
 .about-grid { display: grid; grid-template-columns: minmax(0, .8fr) 1.6fr; gap: 3rem; align-items: start; }
 .portrait {
-  position: relative; aspect-ratio: 2000 / 3017; overflow: hidden; border: 1px dashed var(--muted);
+  position: relative; aspect-ratio: 2000 / 3017; overflow: hidden; border: 5px solid var(--muted);
   display: grid; place-items: center; text-align: center; padding: 1rem;
 }
 /* Once images/headshot.jpg is uploaded it covers the dashed placeholder */
