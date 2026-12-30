@@ -90,7 +90,7 @@ section.block { padding-bottom: 6rem; }
   border-top: 1.5px solid var(--ink);
   padding-top: .8rem; margin-bottom: 2.5rem;
 }
-.block-head h2 { font-size: 1.6rem; font-weight: 400; font-style: italic; color: var(--forest); }
+.block-head h2 { font-size: 1.6rem; font-weight: 400; font-style: italic; color: var(--ink);}
 
 /* ---------- writing ---------- */
 .story {
